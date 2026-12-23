@@ -6,7 +6,7 @@ function Hero() {
             <img src="Media/Images/homeHero.png" alt="HeroImage" className= "mb-5" />
             <h1 className='mt-5'>Inverst In Everything</h1>
             <p>Online platform to invest in stocks, IPOs, derivatives, mutual funds, ETFs, bonds, and more.</p>
-            <button className="p-2 btn btn-primary fs-5 mb-5" style={{width:"20%", margin:"0 auto", backgroundColor:"#387ED1"}}> Sign up for free</button>
+            <button className="p-2 btn btn-primary fs-5 mb-5" style={{width:"20%", margin:"0 auto", backgroundColor:"#387ED1"}}>signup now</button>
         </div>
 
 
